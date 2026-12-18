@@ -1,0 +1,9 @@
+{
+  "appId": "de.nordlingua.app",
+  "appName": "NordLingua",
+  "webDir": "www",
+  "backgroundColor": "#0f172a",
+  "server": {
+    "androidScheme": "https"
+  }
+}
